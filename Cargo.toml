@@ -1,0 +1,11 @@
+[package]
+name = "db-gestor"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+egui = "0.37.0"
+eframe = { version = "0.37.0", features = ["default", "__screenshot"] }
+egui_extras = { version = "0.37.0" }
+tokio = "1.54.1"
+sqlx = "0.9.1"
