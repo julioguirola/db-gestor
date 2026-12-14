@@ -35,6 +35,11 @@ Si una tarea requiere una dependencia nueva o una versión diferente de una exis
 - Puedes ejecutar `cargo build`, `cargo check` y `cargo test` para verificar el proyecto, siempre que las dependencias ya estén declaradas en `Cargo.toml`.
 - No agregues nuevas dependencias sin la autorización explícita del usuario.
 
+### 4. Idioma de los textos visibles
+
+- Todos los textos visibles de la aplicación (etiquetas, botones, headings, placeholders, mensajes, etc.) deben estar en **inglés**.
+- No uses español ni ningún otro idioma en cadenas de texto de la UI.
+
 ## Cómo ejecutar
 
 ```bash
